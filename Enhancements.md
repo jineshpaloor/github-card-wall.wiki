@@ -1,0 +1,1 @@
+* multiple labels can be applied to issues. This is not handled when segregating issues.
